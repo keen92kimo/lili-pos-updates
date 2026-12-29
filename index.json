@@ -1,11 +1,11 @@
 {
   "android": {
-    "version": 3,
-    "name": "0.3",
-    "file": "LiliPos-3.apk",
-    "size": 50972355,
-    "sha256": "416823a254351347854755dc939a683692ae08e97f948299e9138148ae3b7144",
-    "notes": "加入線上更新",
+    "version": 4,
+    "name": "0.4",
+    "file": "LiliPos-4.apk",
+    "size": 50980515,
+    "sha256": "583fb4594a90a8c8797af6b67bde0db3e0c36b8f3082557f8164c4aade131bb9",
+    "notes": "重新設計手機畫面，點餐更清爽好按",
     "min_system": 29
   }
 }
