@@ -1,0 +1,11 @@
+{
+  "android": {
+    "version": 3,
+    "name": "0.3",
+    "file": "LiliPos-3.apk",
+    "size": 50972355,
+    "sha256": "416823a254351347854755dc939a683692ae08e97f948299e9138148ae3b7144",
+    "notes": "加入線上更新",
+    "min_system": 29
+  }
+}
