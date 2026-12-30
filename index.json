@@ -1,11 +1,12 @@
 {
   "android": {
-    "version": 4,
-    "name": "0.4",
-    "file": "LiliPos-4.apk",
-    "size": 50980515,
-    "sha256": "583fb4594a90a8c8797af6b67bde0db3e0c36b8f3082557f8164c4aade131bb9",
-    "notes": "重新設計手機畫面，點餐更清爽好按",
-    "min_system": 29
+    "version": 5,
+    "name": "0.5",
+    "file": "LiliPos-5.apk",
+    "size": 53701343,
+    "sha256": "5d0a1137da3be68c8ed5a8ef2637ccec3d9cd40d41f74c1715888b3114dc5544",
+    "notes": "新增會員、促銷、掃條碼、廚房螢幕、打卡、盤點、部分退貨，可選英文和西文。主機和輔機都要更新",
+    "min_system": 29,
+    "ledger": "5 member=1 kitchen=1 promotion=1 attendance=1 stocktake=1 cloudsync=3"
   }
 }
