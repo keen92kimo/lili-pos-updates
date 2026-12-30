@@ -1,12 +1,12 @@
 {
   "android": {
-    "version": 7,
-    "name": "0.7",
-    "file": "LiliPos-7.apk",
-    "size": 53881567,
-    "sha256": "b50cdda4ebcf52e23eaa590996d6d7e4df471c5e8bafcac76cbb06929018d6e1",
-    "notes": "廚房可依分類印到不同印表機；輔機掃主機的 QR 碼就能配對；設定重新分組。主機和輔機都要更新",
+    "version": 8,
+    "name": "0.8",
+    "file": "LiliPos-8.apk",
+    "size": 54643653,
+    "sha256": "cf1745d27b218a995fb0b9ef67522b07ed6b293a0d98ffebb485d6a1ec4fae93",
+    "notes": "可用 LINE Pay、街口和台灣Pay 記帳，也能分開付款。新增整單折讓、單品折扣、併桌、滿額贈、加價購、生日優惠和贈券。可從 Excel 匯入菜單和舊店會員。頂尖手持機可用內建印表機，請在主機狀態按「試印」。主機和輔機要一起更新。",
     "min_system": 29,
-    "ledger": "5 member=2 kitchen=1 promotion=1 attendance=1 stocktake=1 cloudsync=3 station=1"
+    "ledger": "5 member=3 kitchen=1 promotion=2 attendance=1 stocktake=1 cloudsync=3 station=1 payment=1 discount=2"
   }
 }
