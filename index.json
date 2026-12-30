@@ -1,12 +1,12 @@
 {
   "android": {
-    "version": 8,
-    "name": "0.8",
-    "file": "LiliPos-8.apk",
-    "size": 54643653,
-    "sha256": "cf1745d27b218a995fb0b9ef67522b07ed6b293a0d98ffebb485d6a1ec4fae93",
-    "notes": "可用 LINE Pay、街口和台灣Pay 記帳，也能分開付款。新增整單折讓、單品折扣、併桌、滿額贈、加價購、生日優惠和贈券。可從 Excel 匯入菜單和舊店會員。頂尖手持機可用內建印表機，請在主機狀態按「試印」。主機和輔機要一起更新。",
+    "version": 9,
+    "name": "0.9",
+    "file": "LiliPos-9.apk",
+    "size": 54754245,
+    "sha256": "633ab466408bc864e4f54b1417df35185af6aeb9af7f655932a8ecafa6fd3cc2",
+    "notes": "點桌位後直接返回，不再留下 0 元空單。新增刷卡機連動，預設關閉；綠界刷卡機要用 Windows 電腦當主機。主機和輔機要一起更新。",
     "min_system": 29,
-    "ledger": "5 member=3 kitchen=1 promotion=2 attendance=1 stocktake=1 cloudsync=3 station=1 payment=1 discount=2"
+    "ledger": "5 member=3 kitchen=1 promotion=2 attendance=1 stocktake=1 cloudsync=3 station=1 payment=1 discount=2 card=1"
   }
 }
