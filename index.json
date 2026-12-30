@@ -1,12 +1,12 @@
 {
   "android": {
-    "version": 6,
-    "name": "0.6",
-    "file": "LiliPos-6.apk",
-    "size": 53840607,
-    "sha256": "80bb2bddbf177b1173e0a2632117501473380db0e24edfabeb51f900177bca7d",
-    "notes": "每天自動備份到隨身碟或記憶卡；和 Lili Cloud 配對後，錯誤會自動回報給客服。主機和輔機都要更新",
+    "version": 7,
+    "name": "0.7",
+    "file": "LiliPos-7.apk",
+    "size": 53881567,
+    "sha256": "b50cdda4ebcf52e23eaa590996d6d7e4df471c5e8bafcac76cbb06929018d6e1",
+    "notes": "廚房可依分類印到不同印表機；輔機掃主機的 QR 碼就能配對；設定重新分組。主機和輔機都要更新",
     "min_system": 29,
-    "ledger": "5 member=2 kitchen=1 promotion=1 attendance=1 stocktake=1 cloudsync=3"
+    "ledger": "5 member=2 kitchen=1 promotion=1 attendance=1 stocktake=1 cloudsync=3 station=1"
   }
 }
