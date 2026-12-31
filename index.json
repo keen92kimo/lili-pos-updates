@@ -1,11 +1,11 @@
 {
   "android": {
-    "version": 9,
-    "name": "0.9",
-    "file": "LiliPos-9.apk",
-    "size": 54754245,
-    "sha256": "633ab466408bc864e4f54b1417df35185af6aeb9af7f655932a8ecafa6fd3cc2",
-    "notes": "點桌位後直接返回，不再留下 0 元空單。新增刷卡機連動，預設關閉；綠界刷卡機要用 Windows 電腦當主機。主機和輔機要一起更新。",
+    "version": 10,
+    "name": "0.10",
+    "file": "LiliPos-10.apk",
+    "size": 54791109,
+    "sha256": "69be8160e68dfaa7877d0b573e4539878b36622ba993e8a722229259f84d9855",
+    "notes": "新增盤點機和打卡機版型：開始畫面可選這台的用途，之後打開 App 會自動回到那個畫面。主機和輔機請一起更新。",
     "min_system": 29,
     "ledger": "5 member=3 kitchen=1 promotion=2 attendance=1 stocktake=1 cloudsync=3 station=1 payment=1 discount=2 card=1"
   }
