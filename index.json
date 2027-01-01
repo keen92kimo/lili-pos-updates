@@ -1,11 +1,11 @@
 {
   "android": {
-    "version": 11,
-    "name": "0.11",
-    "file": "LiliPos-11.apk",
+    "version": 12,
+    "name": "0.12",
+    "file": "LiliPos-12.apk",
     "size": 54819781,
-    "sha256": "a76669d581c18e920afedf2401718ff3a878010ebcef52498fdaf0e85fa07f7e",
-    "notes": "登入後先到主畫面，按返回可以回來。新增切換收銀員，不用登出，桌單不變。主畫面的「離開」可以重新選主機、輔機和用途。主機和輔機請一起更新。",
+    "sha256": "3ceacb3ff5b3b9379f30247964a32b27ac19ea5f67eb826b32b33befdf69f466",
+    "notes": "修正 Android 10 更新時誤判簽章不同。這次若仍出現簽章不同，請用瀏覽器到下載頁下載，直接蓋過舊版安裝，不要移除舊版；之後就能在這裡更新。主機和輔機請一起更新。",
     "min_system": 29,
     "ledger": "5 member=3 kitchen=1 promotion=2 attendance=1 stocktake=1 cloudsync=3 station=1 payment=1 discount=2 card=1"
   }
