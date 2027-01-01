@@ -1,11 +1,11 @@
 {
   "android": {
-    "version": 10,
-    "name": "0.10",
-    "file": "LiliPos-10.apk",
-    "size": 54791109,
-    "sha256": "69be8160e68dfaa7877d0b573e4539878b36622ba993e8a722229259f84d9855",
-    "notes": "新增盤點機和打卡機版型：開始畫面可選這台的用途，之後打開 App 會自動回到那個畫面。主機和輔機請一起更新。",
+    "version": 11,
+    "name": "0.11",
+    "file": "LiliPos-11.apk",
+    "size": 54819781,
+    "sha256": "a76669d581c18e920afedf2401718ff3a878010ebcef52498fdaf0e85fa07f7e",
+    "notes": "登入後先到主畫面，按返回可以回來。新增切換收銀員，不用登出，桌單不變。主畫面的「離開」可以重新選主機、輔機和用途。主機和輔機請一起更新。",
     "min_system": 29,
     "ledger": "5 member=3 kitchen=1 promotion=2 attendance=1 stocktake=1 cloudsync=3 station=1 payment=1 discount=2 card=1"
   }
